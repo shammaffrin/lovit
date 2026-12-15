@@ -12,12 +12,14 @@ const app = express();
 
 // ✅ Allowed origins list
 const allowedOrigins = [
+  "https://lovitluxe.com",
+  "https://www.lovitluxe.com",
   "https://lovit.in",
   "https://www.lovit.in",
   "http://localhost:5173",
   "http://localhost:3000",
   process.env.CLIENT_URL,
-];
+].filter(Boolean);
 
 // ✅ Dynamic CORS setup
 app.use(
